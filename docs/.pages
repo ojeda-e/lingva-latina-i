@@ -1,4 +1,5 @@
 nav:
   - Home: index.md
   - capitula
+  - grammatica
   - Progress: progress.md
