@@ -24,11 +24,10 @@ For each chapter of the book (CAPITVLVM), the following files are included in th
 | File | Content |
 |------|---------|
 | `compendium.md` | Chapter summary |
-| `grammatica.md` | Grammar notes |
 | `vocabulum.md` | New vocabulary |
 | `exercitia/pensvm_*.md` | (My)Exercise solutions |
 
-Chapter folders are located under `docs/capitula/CAP_01/` … `docs/capitula/CAP_35/`.
+Chapter folders are located under `docs/capitula/CAP_01/` ... `docs/capitula/CAP_35/`. Grammar notes are kept separately, one file per chapter, under `docs/grammatica/`.
 
 ```bash
 ├── docs/
@@ -36,11 +35,13 @@ Chapter folders are located under `docs/capitula/CAP_01/` … `docs/capitula/CAP
 │   ├── progress.md             # generated on build
 │   ├── capitula/
 │   │   └── CAP_01/             # study notes - Cap I
-│   │       ├── grammatica.md
 │   │       ├── compendium.md
 │   │       ├── vocabulum.md
 │   │       └── exercitia/
 │   │           └── pensvm_1.md
+│   ├── grammatica/
+│   │   ├── pronuntiatio.md     # pronunciation and accent
+│   │   └── CAP_01.md           # grammar notes - Cap I
 │   └── stylesheets/
 ├── hooks/progress.py           # progress tracking
 ├── progress/progress.json

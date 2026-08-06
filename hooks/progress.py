@@ -9,13 +9,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CHAPTERS = DOCS / "capitula"
+GRAMMATICA = DOCS / "grammatica"
 PROGRESS_JSON = ROOT / "progress" / "progress.json"
 PROGRESS_MD = DOCS / "progress.md"
 
 TOTAL_CHAPTERS = 35
 AREAS = ("grammatica", "vocabulum", "exercitia")
 STATUS_ORDER = {"not_started": 0, "in_progress": 1, "done": 2}
-GRAMMATICA_SMALLCAPS_EXCLUDED = "capitula/CAP_01/grammatica.md"
+SMALLCAPS_EXCLUDED = "/compendium.md"
 
 def ordinal_to_roman(number: int) -> str:
     result = ""
@@ -132,7 +133,7 @@ def collect_chapters() -> list[ChapterProgress]:
 
         grammatica = merge_status(
             chapter_override.get("grammatica"),
-            status_from_file(chapter_path / "grammatica.md"),
+            status_from_file(GRAMMATICA / f"{nav_link}.md"),
         )
         vocabulum = merge_status(
             chapter_override.get("vocabulum"),
@@ -202,9 +203,10 @@ def summary_stats(chapters: list[ChapterProgress]) -> dict:
 
 
 def chapter_link(ch: ChapterProgress) -> str:
-    if not ch.exists:
-        return ch.roman
-    return f"[{ch.roman}](capitula/{ch.nav_link}/grammatica.md)"
+    for page in ("compendium.md", "vocabulum.md", "exercitia/pensvm_1.md"):
+        if (CHAPTERS / ch.nav_link / page).is_file():
+            return f"[{ch.roman}](capitula/{ch.nav_link}/{page})"
+    return ch.roman
 
 
 def render_progress_md(chapters: list[ChapterProgress], stats: dict) -> str:
@@ -262,9 +264,23 @@ def render_progress_md(chapters: list[ChapterProgress], stats: dict) -> str:
     return "\n".join(lines)
 
 
-def write_yaml(path: Path, content: str) -> None:
+def without_timestamp(text: str) -> str:
+    return re.sub(r"^_Generated .*_$", "", text, flags=re.MULTILINE)
+
+
+def write_if_changed(path: Path, content: str) -> None:
+    # `mkdocs serve` watches docs/, so rewriting an unchanged file would
+    # trigger another build, which would rewrite it again, forever.
+    if path.is_file():
+        current = path.read_text(encoding="utf-8")
+        if without_timestamp(current) == without_timestamp(content):
+            return
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(content.rstrip() + "\n", encoding="utf-8")
+    path.write_text(content, encoding="utf-8")
+
+
+def write_yaml(path: Path, content: str) -> None:
+    write_if_changed(path, content.rstrip() + "\n")
 
 
 def generate_chapter_pages(ch: ChapterProgress) -> None:
@@ -273,13 +289,13 @@ def generate_chapter_pages(ch: ChapterProgress) -> None:
         return
 
     nav_lines = ["nav:"]
-    for name in ("compendium.md", "grammatica.md", "vocabulum.md"):
-        if (chapter_path / name).is_file():
-            nav_lines.append(f"  - {name}")
-
     exercitia_dir = chapter_path / "exercitia"
+    if (chapter_path / "compendium.md").is_file():
+        nav_lines.append("  - compendium.md")
     if exercitia_dir.is_dir() and any(exercitia_dir.glob("pensvm_*.md")):
         nav_lines.append("  - exercitia")
+    if (chapter_path / "vocabulum.md").is_file():
+        nav_lines.append("  - vocabulum.md")
 
     write_yaml(
         chapter_path / ".pages",
@@ -293,6 +309,18 @@ def generate_chapter_pages(ch: ChapterProgress) -> None:
         )
 
 
+def generate_grammatica_nav(chapters: list[ChapterProgress]) -> None:
+    if not GRAMMATICA.is_dir():
+        return
+    lines = ["title: GRAMMATICA", "nav:"]
+    if (GRAMMATICA / "pronuntiatio.md").is_file():
+        lines.append("  - pronuntiatio.md")
+    for ch in chapters:
+        if (GRAMMATICA / f"{ch.nav_link}.md").is_file():
+            lines.append(f"  - CAPITVLVM {ch.roman}: {ch.nav_link}.md")
+    write_yaml(GRAMMATICA / ".pages", "\n".join(lines))
+
+
 def generate_nav(chapters: list[ChapterProgress]) -> None:
     existing = [ch for ch in chapters if ch.exists]
     CHAPTERS.mkdir(parents=True, exist_ok=True)
@@ -304,13 +332,14 @@ def generate_nav(chapters: list[ChapterProgress]) -> None:
 
     for ch in existing:
         generate_chapter_pages(ch)
+    generate_grammatica_nav(chapters)
 
 
 def generate_all() -> None:
     chapters = collect_chapters()
     stats = summary_stats(chapters)
     CHAPTERS.mkdir(parents=True, exist_ok=True)
-    PROGRESS_MD.write_text(render_progress_md(chapters, stats), encoding="utf-8")
+    write_if_changed(PROGRESS_MD, render_progress_md(chapters, stats))
     generate_nav(chapters)
 
 
@@ -320,7 +349,7 @@ def on_pre_build(config, **kwargs) -> None:
 
 def on_post_page(output, page, config, **kwargs):
     path = page.file.src_path.replace("\\", "/")
-    if not path.startswith("capitula/") or path == GRAMMATICA_SMALLCAPS_EXCLUDED:
+    if not path.startswith("capitula/") or path.endswith(SMALLCAPS_EXCLUDED):
         return output
     return output.replace("<body ", '<body class="capitulum-page" ', 1)
 
