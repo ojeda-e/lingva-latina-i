@@ -1,0 +1,21 @@
+# COMPENDIVM
+
+![La familia de Iūlius: Iūlius, Mārcus, Quīntus, Iūlia y Aemilia; y los esclavos Syra, Dēlia, Dāvus y Mēdus](../../img/familia.svg)
+
+## Familia Rōmāna
+
+El capítulo presenta a la familia de Iūlius. En Roma, la *familia* incluye también a los esclavos.
+
+- **Padres.** Iūlius es el padre y el *dominus*; Aemilia es la madre y la *domina*.
+- **Hijos (*līberī*).** Son tres: Mārcus, Quīntus y Iūlia.
+- **Esclavos (*servī* y *ancillae*).** Dāvus y Mēdus son esclavos de Iūlius; Syra y Dēlia, esclavas de Aemilia. Es una familia grande: tiene cien esclavos.
+
+## Qué se aprende
+
+- Genitivo para expresar posesión: *servus Iūliī*, *ancilla Aemiliae*
+- Preguntas con *quis*, *quae*, *quid*, *cuius* y *quot*
+- Números: *ūnus, duo, trēs* y *centum*
+- Posesivos: *meus* y *tuus*
+- La conjunción *-que*: *Mārcus, Quīntus Iūliaque*
+
+Más detalles en [Grammatica](../../grammatica/CAP_02.md).
