@@ -2,13 +2,14 @@
 
 ## A
 - ancilla, ancillae.
+- antīquus, antīqua, antīquum.
 
 ## C
 - centum (invariable).
+- cēterī, cēterae, cētera.
 - cuius?
 
 ## D
-- decem (invariable).
 - domina, dominae.
 - dominus, dominī.
 - duo, duae, duo.
@@ -16,41 +17,46 @@
 ## F
 - familia, familiae.
 - fēmina, fēminae.
+- fēminīnum.
 - fīlia, fīliae.
 - fīlius, fīliī.
+
+## G
+- genetīvus.
 
 ## L
 - liber, librī.
 - līberī.
 
 ## M
+- masculīnum.
 - māter.
 - meus, mea, meum.
 
+## N
+- neutrum.
+- novus, nova, novum.
+
 ## P
+- pāgina, pāginae.
 - pater.
-- prīmus, prīma, prīmum.
 - puella, puellae.
 - puer, puerī.
 
 ## Q
+- quae?
 - -que (= et).
-- quis? quae? quid?
+- quī?
+- quis?
 - quot? (invariable).
 
 ## S
-- secundus, secunda, secundum.
 - servus, servī.
 
 ## T
-- tertius, tertia, tertium.
 - titulus, titulī.
 - trēs, trēs, tria.
 - tuus, tua, tuum.
 
-## U
-- ūnus, ūna, ūnum.
-
 ## V
-- vīgintī (invariable).
 - vir, virī.

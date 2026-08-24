@@ -6,4 +6,4 @@
 
 > Cornēlius: “Quot servī sunt in familiā tuā?” Iūlius: “In familiā meā sunt centum servī”. Cornēlius: “Familia tua magna est!”
 
-> ‘LINGVA LATINA’ est titulus prīmus librī tuī Latīnī.
+> ‘LINGVA LATINA’ est titulus librī tuī Latīnī.

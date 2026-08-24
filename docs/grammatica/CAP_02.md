@@ -15,14 +15,6 @@ El sufijo **-que** (= *et*) une palabras de cualquier tipo. Se agrega al último
 
 - Dāvus, Dēlia Mēdus**que** → Dāvus, Dēlia **et** Mēdus
 
-## Familia en Roma
-
-Todas las personas bajo la autoridad del *pater familiās* (→ *patria potestās*). Unidad legal y económica.
-
-- Esposa (*uxor*)
-- Hijos (*līberī*)
-- Esclavos (*servī*)
-
 ## Desinencias
 
 Sustantivos de acuerdo al género.
@@ -67,6 +59,10 @@ Para expresar relación de propiedad se necesita el caso genitivo (→ forma del
 | Genitivo | cuius? | cuius? | cuius? |
 
 - **Cuius** servus est Dāvus? Dāvus servus Iūli**ī** est.
+
+El plural masculino de *quis?* es ***quī?***
+
+- **Quī** sunt Mārcus et Quīntus? Mārcus et Quīntus sunt fīliī Iūliī.
 
 ## Interrogativos: cuánto
 
