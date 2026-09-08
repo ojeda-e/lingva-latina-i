@@ -1,5 +1,7 @@
 # COMPENDIVM
 
+![Iūlia canta «lalla», Mārcus se tapa los oídos y Quīntus mira hacia otro lado](../../img/puer-improbus.svg)
+
 ## Puer improbus
 
 1. Iūlia canta contenta, y Mārcus le pega porque canta. Iūlia llora.
