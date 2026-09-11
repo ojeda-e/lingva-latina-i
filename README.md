@@ -17,6 +17,12 @@ Both vocabulary and grammar are acquired inductively through repeated exposure t
 
 The notes included in this repository are also based on the **Spanish student guide (*Manual del Alumno*)**, which I use as a companion to the main text.
 
+## Listen to the chapters
+
+Since the book is written entirely in Latin, it helps to hear how each chapter sounds. The YouTube channel [Via Latina](https://www.youtube.com/@via.latina) has a [playlist with all 35 chapters read aloud](https://www.youtube.com/playlist?list=PLeAdgLsSLlqoJ8Ji6zvfrwCSQgKSGSOOP), one video per chapter. Note that the readings use the ecclesiastical (Roman) pronunciation, which differs from the classical one.
+
+Many thanks to Via Latina for recording the whole book and sharing it with everyone!
+
 ## Repository layout
 
 For each chapter of the book (CAPITVLVM), the following files are included in the corresponding folder:
