@@ -2,6 +2,8 @@
 
 [![Mapa en mosaico del Imperio romano, con las regiones, islas, ríos y ciudades del capítulo](../../img/imperium.webp)](../../img/imperium.webp)
 
+**Audio:** [Capitulum I leído en voz alta](https://www.youtube.com/watch?v=HpUxN01Ew_4&list=PLeAdgLsSLlqoJ8Ji6zvfrwCSQgKSGSOOP), del canal Via Latina (pronunciación eclesiástica).
+
 ## Imperium Rōmānum
 
 El capítulo describe la geografía del Imperio romano: dónde está cada lugar y qué es.

@@ -2,6 +2,8 @@
 
 ![Iūlia canta «lalla», Mārcus se tapa los oídos y Quīntus mira hacia otro lado](../../img/puer-improbus.svg)
 
+**Audio:** [Capitulum III leído en voz alta](https://www.youtube.com/watch?v=YwmMZLUN5Rk&list=PLeAdgLsSLlqoJ8Ji6zvfrwCSQgKSGSOOP), del canal Via Latina (pronunciación eclesiástica).
+
 ## Puer improbus
 
 1. Iūlia canta contenta, y Mārcus le pega porque canta. Iūlia llora.

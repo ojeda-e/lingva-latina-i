@@ -2,6 +2,8 @@
 
 ![La familia de Iūlius: Iūlius, Mārcus, Quīntus, Iūlia y Aemilia; y los esclavos Syra, Dēlia, Dāvus y Mēdus](../../img/familia.svg)
 
+**Audio:** [Capitulum II leído en voz alta](https://www.youtube.com/watch?v=cN9qqT4wOy0&list=PLeAdgLsSLlqoJ8Ji6zvfrwCSQgKSGSOOP), del canal Via Latina (pronunciación eclesiástica).
+
 ## Familia Rōmāna
 
 El capítulo presenta a la familia de Iūlius. En Roma, la *familia* incluye también a los esclavos.
