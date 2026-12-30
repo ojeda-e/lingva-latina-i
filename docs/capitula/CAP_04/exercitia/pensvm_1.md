@@ -1,0 +1,3 @@
+## Pensum 1
+
+> Medus adest. Dāvust abest. Iūlius imperat: “Vocā Dāvum, Mēde!” Medus Dāvum vocat. “Dāve! Venī!” Dāvus venit neque Iūlium videt. Mēdus: “Salūtā dominum!” Davus dominum salutat. “Salvē, dominē! Quid est?” Dominus: “Tacē, servē! Nummī mei ubi sunt?” Servus tacet neque respondet. Iūlius: “Respondē!” Dāvus: “Interrogat Medum!” Iulius Mēdum interrogat: “Ubi est pecūnia mea, Mēde?” Medus: “Davus pecūniam tuam habet.” Iūlius: “Ponē sacculum tuum in mēnsā, Davē!” Dāvus pāret: sacculum suum in mēnsā pōnet. Dāvus: “Vidē, domine sacculus meus vacuus est.” Iūlius: “Sūmē sacculum tuum et discēdit, bone serve!” Dāvus sacculum suum sūmit et discēdit.
