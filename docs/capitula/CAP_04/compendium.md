@@ -1,5 +1,7 @@
 # COMPENDIVM
 
+![Iūlius, sentado, cuenta diez monedas en la mesa; Aemilia se inclina para mirar y Mēdus espera de pie](../../img/dominus-et-servi.svg)
+
 **Audio:** [Capitulum IV leído en voz alta](https://www.youtube.com/watch?v=pJdj4D19jTY&list=PLeAdgLsSLlqoJ8Ji6zvfrwCSQgKSGSOOP), del canal Via Latina (pronunciación eclesiástica).
 
 ## Dominus et servī

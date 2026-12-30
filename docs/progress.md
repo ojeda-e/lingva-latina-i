@@ -3,11 +3,11 @@
 Tracker for all 35 chapters of *Familia Romana*. 
 !!! summary "Overview"
     
-    - **Overall completion:** 10.2%
-    - **Chapters complete:** 2 / 35
+    - **Overall completion:** 11.1%
+    - **Chapters complete:** 3 / 35
     - **Chapters started:** 4 / 35
     - **Grammatica done:** 4 / 35
-    - **vocabulum done:** 3 / 35
+    - **vocabulum done:** 4 / 35
     - **Exercitia done:** 3 / 35
 
 | Cap | Grammatica | vocabulum | Exercitia | Overall |
@@ -15,7 +15,7 @@ Tracker for all 35 chapters of *Familia Romana*.
 | [I](capitula/CAP_01/compendium.md) | ✅ | ✅ | ✅ 3/3 | 100.0% |
 | [II](capitula/CAP_02/compendium.md) | ✅ | ✅ | 🟡 2/3 | 88.9% |
 | [III](capitula/CAP_03/compendium.md) | ✅ | ✅ | ✅ 3/3 | 100.0% |
-| [IV](capitula/CAP_04/compendium.md) | ✅ | ⬜ | ✅ 3/3 | 66.7% |
+| [IV](capitula/CAP_04/compendium.md) | ✅ | ✅ | ✅ 3/3 | 100.0% |
 | V | ⬜ | ⬜ | ⬜ — | 0.0% |
 | VI | ⬜ | ⬜ | ⬜ — | 0.0% |
 | VII | ⬜ | ⬜ | ⬜ — | 0.0% |
@@ -56,4 +56,4 @@ Tracker for all 35 chapters of *Familia Romana*.
 | 🟡 | In progress |
 | ⬜ | Not started |
 
-_Generated 2026-12-30 20:43 UTC_
+_Generated 2026-12-30 20:53 UTC_
